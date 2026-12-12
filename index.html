@@ -9,8 +9,9 @@
   <meta property="og:description" content="Herramientas de IA, prompts listos para usar y recursos educativos adaptados a tu profesión. Completamente gratis.">
   <meta property="og:url" content="https://gomezcelena21.github.io/EduContext/">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://gomezcelena21.github.io/EduContext/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1a1f2e">
+<link rel="canonical" href="https://gomezcelena21.github.io/EduContext/">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,6 +19,7 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+<noscript><p style="padding:1rem;text-align:center">EduContext necesita JavaScript para mostrar los perfiles. Por favor, activalo en tu navegador.</p></noscript>
 
 <!-- ═══ MENÚ HAMBURGUESA ════════════════════════════════════ -->
 <!-- MENÚ DESPLEGABLE -->
@@ -29,7 +31,7 @@
     <a href="#" onclick="closeMenu(); showProfiles(); return false;" style="color:#e2e8f0;text-decoration:none;padding:0.75rem 1rem;border-radius:8px;font-size:0.95rem;font-weight:500;display:block;" onmouseover="this.style.background='#2a2f3e'" onmouseout="this.style.background='transparent'">🔍 Explorar perfiles</a>
     <a href="#" onclick="closeMenu(); showLanding(); setTimeout(function(){var el=document.getElementById('participar-section');if(el)el.scrollIntoView({behavior:'smooth'});},400); return false;" style="color:#e2e8f0;text-decoration:none;padding:0.75rem 1rem;border-radius:8px;font-size:0.95rem;font-weight:500;display:block;" onmouseover="this.style.background='#2a2f3e'" onmouseout="this.style.background='transparent'">💬 Participar</a>
     <a href="#" onclick="closeMenu(); showLanding(); setTimeout(function(){var el=document.getElementById('sobre-section');if(el)el.scrollIntoView({behavior:'smooth'});},400); return false;" style="color:#e2e8f0;text-decoration:none;padding:0.75rem 1rem;border-radius:8px;font-size:0.95rem;font-weight:500;display:block;" onmouseover="this.style.background='#2a2f3e'" onmouseout="this.style.background='transparent'">ℹ️ Sobre EduContext</a>
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" onclick="closeMenu();" style="color:#64d2ff;text-decoration:none;padding:0.75rem 1rem;border-radius:8px;font-size:0.95rem;font-weight:600;display:block;margin-top:0.5rem;border:1px solid #2a2f3e;" onmouseover="this.style.background='#2a2f3e'" onmouseout="this.style.background='transparent'">💬 Sugerí un perfil</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" rel="noopener noreferrer" onclick="closeMenu();" style="color:#64d2ff;text-decoration:none;padding:0.75rem 1rem;border-radius:8px;font-size:0.95rem;font-weight:600;display:block;margin-top:0.5rem;border:1px solid #2a2f3e;" onmouseover="this.style.background='#2a2f3e'" onmouseout="this.style.background='transparent'">💬 Sugerí un perfil</a>
   </nav>
 </div>
 
@@ -60,7 +62,7 @@
   <div class="stats">
     <div class="stat"><div class="stat-n">34+</div><div class="stat-l">Perfiles disponibles</div></div>
     <div class="stat"><div class="stat-n">200+</div><div class="stat-l">Herramientas IA</div></div>
-    <div class="stat"><div class="stat-n">300+</div><div class="stat-l">Prompts listos</div></div>
+    <div class="stat"><div class="stat-n">130+</div><div class="stat-l">Prompts listos</div></div>
     <div class="stat"><div class="stat-n">100%</div><div class="stat-l">Gratuito</div></div>
   </div>
 
@@ -258,7 +260,7 @@
           <div class="sobre-avatar">CG</div>
           <div>
             <strong>Celena Gómez</strong>
-            <span>Estudiante de Ciencias de Datos · Creadora de EduContext</span>
+            <span>Estudiante de Ciencia de Datos e Inteligencia Artificial · Creadora de EduContext</span>
           </div>
         </div>
       </div>
@@ -299,7 +301,7 @@
       </div>
     </div>
     <div style="text-align:center; margin-top:2.5rem">
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" class="btn-primary">💬 Completar formulario de sugerencias</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" rel="noopener noreferrer" class="btn-primary">💬 Completar formulario de sugerencias</a>
     </div>
   </div>
 
@@ -317,7 +319,7 @@
   <footer style="text-align:center; padding:2rem; color:var(--muted); font-size:0.85rem; border-top:1px solid var(--border)">
     Creado por <strong>Celena Gómez</strong> · 2026 · EduContext es gratuito y sin fines de lucro
     <br><br>
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" style="color:var(--cyan)">💬 Sugerí un perfil o dejá tu opinión</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" rel="noopener noreferrer" style="color:var(--cyan)">💬 Sugerí un perfil o dejá tu opinión</a>
   </footer>
 
 </div><!-- /#landing -->
@@ -331,7 +333,7 @@
     <p>Encontrá el contenido adaptado a tu profesión, oficio o contexto de vida.</p>
     <div class="search-bar">
       <span class="search-icon">🔍</span>
-      <input type="text" id="search-input" placeholder="Buscar perfil..." oninput="filterProfiles(this.value)" autocomplete="off">
+      <input type="text" id="search-input" aria-label="Buscar perfil" placeholder="Buscar perfil..." oninput="filterProfiles(this.value)" autocomplete="off">
     </div>
     <!-- Filtros de categoría -->
     <div class="category-filters" id="category-filters">
@@ -346,7 +348,7 @@
   </div>
   <div class="profiles-grid" id="profiles-grid"></div>
   <div style="text-align:center; padding:2rem;">
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" class="btn-secondary">💬 ¿No encontrás tu perfil? Sugerilo acá</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" rel="noopener noreferrer" class="btn-secondary">💬 ¿No encontrás tu perfil? Sugerilo acá</a>
   </div>
 </div><!-- /#profiles -->
 
@@ -371,7 +373,7 @@
       <div class="nav-item" onclick="setNav(this,'tips')"><span class="icon">💡</span>Consejos</div>
     </nav>
     <div class="sidebar-footer">
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" class="btn-sugerir">💬 Sugerí un perfil</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXTHajgp5SBA2nBEB9XsKcWV3fCvSxNCbvtkpeQhLTg5xMAg/viewform" target="_blank" rel="noopener noreferrer" class="btn-sugerir">💬 Sugerí un perfil</a>
     </div>
   </aside>
 
