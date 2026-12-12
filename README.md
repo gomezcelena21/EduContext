@@ -6,6 +6,15 @@ EduContext es una plataforma educativa gratuita que reúne herramientas de IA, p
 
 Sitio en vivo: https://gomezcelena21.github.io/EduContext/
 
+## Dos versiones de EduContext
+
+EduContext existe en dos versiones distintas, aunque se parecen:
+
+- **Esta versión (GitHub Pages):** el sitio estático que se publica desde este repositorio. Es la base del proyecto: perfiles, herramientas, prompts y recursos, sin asistente de IA.
+- **Versión de Webflow:** una versión aparte, más completa, que incluye su propio asistente de IA integrado con Chatbase. Se mantiene por separado y no se edita desde este repositorio.
+
+Este repositorio fue el punto de partida para construir la versión con asistente.
+
 ## Qué incluye
 
 - **34 perfiles** organizados en 6 categorías: oficios, profesiones, emprendimiento, estudiantes, tecnología y vida y cultura.
